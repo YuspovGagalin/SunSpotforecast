@@ -5,10 +5,10 @@
 -----
 #　解説スライド　Пояснительные слайды　Diapositives explicatives　Explanatory slides
 
-solar_analysis_technical_4slides.pdf
-solar_analysis_technical_Russian.pdf
-solar_analysis_technical_French.pdf
-solar_analysis_technical_English.pdf
+https://github.com/user-attachments/assets/solar_analysis_technical_4slides.pdf
+https://github.com/user-attachments/assets/solar_analysis_technical_Russian.pdf
+https://github.com/user-attachments/assets/solar_analysis_technical_French.pdf
+https://github.com/user-attachments/assets/solar_analysis_technical_English.pdf
 -----
 
 # 黒点データを動画に　Видео с данными о солнечных пятнах　Vidéo de données sur les taches solaires　Sunspot data in video format　
