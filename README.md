@@ -5,13 +5,10 @@
 -----
 #　解説スライド　Пояснительные слайды　Diapositives explicatives　Explanatory slides
 
-https://github.com/user-attachments/assets/solar_analysis_technical_4slides.pdf
-
-https://github.com/user-attachments/assets/solar_analysis_technical_Russian.pdf
-
-https://github.com/user-attachments/assets/solar_analysis_technical_French.pdf
-
-https://github.com/user-attachments/assets/solar_analysis_technical_English.pdf
+https://github.com/YuspovGagalin.github.io/SunSpotforecast/solar_analysis_technical_4slides.pdf
+https://github.com/YuspovGagalin.github.io/SunSpotforecast/solar_analysis_technical_Russian.pdf
+https://github.com/YuspovGagalin.github.io/SunSpotforecast/solar_analysis_technical_French.pdf
+https://github.com/YuspovGagalin.github.io/SunSpotforecast/solar_analysis_technical_English.pdf
 
 -----
 
