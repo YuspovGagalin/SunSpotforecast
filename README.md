@@ -15,6 +15,8 @@ https://YuspovGagalin.github.io/SunSpotforecast/solar_analysis_technical_English
 
 https://YuspovGagalin.github.io/SunSpotforecast/solar_analysis_technical_Chinese.pdf
 
+https://YuspovGagalin.github.io/SunSpotforecast/solar_analysis_technical_German.pdf
+
 -----
 
 # 黒点データを動画に　Видео с данными о солнечных пятнах　Vidéo de données sur les taches solaires　Sunspot data in video format　
